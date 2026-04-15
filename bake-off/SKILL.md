@@ -1,4 +1,3 @@
-{code}
 ---
 name: bake-off
 description: Generates N parallel implementations of a prompt using sub-agents, presents them for comparison, and iterates until the user selects a winner to merge back.
